@@ -1,0 +1,3 @@
+# Cosmic Gift Guide lives at portugalicious.pt/gift-guide (served from Rita's existing guide site)
+/gift-guide    /gift-guide/    301
+/gift-guide/*  https://presentes-dos-signos.netlify.app/:splat  200

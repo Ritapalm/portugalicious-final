@@ -1,0 +1,7 @@
+[
+{"section":"books","name":"Book title 1","description":"One line about the book.","url":"https://www.amazon.es/","button":"Buy on Amazon"},
+{"section":"books","name":"Book title 2","description":"One line about the book.","url":"https://www.amazon.es/","button":"Buy on Amazon"},
+{"section":"favourites","name":"Cataplana pan","description":"The copper pan behind Portugal's famous seafood stews.","url":"https://www.amazon.es/","button":"See it"},
+{"section":"favourites","name":"Lisbon food tour","description":"Taste your way through the old town with a local guide.","url":"#","button":"Book it"},
+{"section":"favourites","name":"Tinned fish gift box","description":"A pretty box of Portuguese sardines, a perfect gift.","url":"https://www.amazon.es/","button":"See it"}
+]
