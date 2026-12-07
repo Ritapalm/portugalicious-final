@@ -29,8 +29,8 @@ async function getLinks() {
   return [];
 }
 const TONE = {"fun-facts":["#9fb8d6","#3d6696","#1d3557"],"food":["#f4d27a","#c98a3a","#7a4a22"],"explore":["#a9c08a","#5e7d45","#2f4a2c"],"local":["#d6b48f","#8b5e3c","#3b2a20"],"books":["#7fa6c2","#2f5f86","#14283d"],"favourites":["#e8d9c4","#b89b78","#6d5a48"]};
-const thumb = cat => { const t = TONE[cat] || ["#c9c4ba","#8f9aa0","#4b555c"]; return `<div class="ph thumb" aria-hidden="true" style="background:radial-gradient(120% 90% at 20% 15%,${t[0]} 0%,transparent 55%),linear-gradient(160deg,${t[0]} 0%,${t[1]} 55%,${t[2]} 100%)"><span>Photo</span></div>`; };
-const card = (cat, title, text, url, label, button) => `<article class="${button ? "item" : "post"}">${thumb(cat)}<div class="body"><span class="label">${esc(label)}</span><h3>${button ? esc(title) : `<a href="${esc(safeUrl(url))}">${esc(title)}</a>`}</h3><p>${esc(text)}</p>${button ? `<a class="btn" href="${esc(safeUrl(url))}" rel="sponsored noopener" target="_blank">${esc(button)}</a>` : ""}</div></article>`;
+const thumb = (cat, img) => { if (img) return `<img class="thumb" src="${esc(img)}" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block">`; const t = TONE[cat] || ["#c9c4ba","#8f9aa0","#4b555c"]; return `<div class="ph thumb" aria-hidden="true" style="background:radial-gradient(120% 90% at 20% 15%,${t[0]} 0%,transparent 55%),linear-gradient(160deg,${t[0]} 0%,${t[1]} 55%,${t[2]} 100%)"><span>Photo</span></div>`; };
+const card = (cat, title, text, url, label, button, img) => `<article class="${button ? "item" : "post"}">${thumb(cat, img)}<div class="body"><span class="label">${esc(label)}</span><h3>${button ? esc(title) : `<a href="${esc(safeUrl(url))}">${esc(title)}</a>`}</h3><p>${esc(text)}</p>${button ? `<a class="btn" href="${esc(safeUrl(url))}" rel="sponsored noopener" target="_blank">${esc(button)}</a>` : ""}</div></article>`;
 
 const linkBoxes = document.querySelectorAll("[data-links]");
 if (linkBoxes.length) getLinks().then(list => {
@@ -43,7 +43,7 @@ if (linkBoxes.length) getLinks().then(list => {
 const postBoxes = document.querySelectorAll("[data-posts]");
 if (postBoxes.length) fetch("posts.json").then(r => r.ok ? r.json() : []).catch(() => []).then(posts => {
   for (const box of postBoxes) {
-    const show = f => { const p = f === "all" ? posts : posts.filter(x => x.cat === f); box.innerHTML = p.length ? p.map(x => card(x.cat, x.title, x.summary, x.url, NAMES[x.cat] || "")).join("") : `<p class="empty">First posts coming soon.</p>`; };
+    const show = f => { const p = f === "all" ? posts : posts.filter(x => x.cat === f); box.innerHTML = p.length ? p.map(x => card(x.cat, x.title, x.summary, x.url, NAMES[x.cat] || "", "", x.image)).join("") : `<p class="empty">First posts coming soon.</p>`; };
     show(box.dataset.posts);
     if (box.hasAttribute("data-filterable")) for (const c of document.querySelectorAll(".chip")) c.addEventListener("click", () => {
       for (const o of document.querySelectorAll(".chip")) o.setAttribute("aria-pressed", o === c);
