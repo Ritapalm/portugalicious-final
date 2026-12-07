@@ -51,4 +51,13 @@ if (postBoxes.length) fetch("posts.json").then(r => r.ok ? r.json() : []).catch(
     });
   }
 });
+const tiles = document.querySelectorAll(".mosaic [data-cat]");
+if (tiles.length) fetch("posts.json").then(r => r.ok ? r.json() : []).catch(() => []).then(posts => {
+  for (const tile of tiles) {
+    const p = posts.find(x => x.cat === tile.dataset.cat); if (!p) continue;
+    tile.querySelector(".cap").innerHTML = `<span class="kicker">${esc(NAMES[p.cat])}</span><h3 class="t">${esc(p.title)}</h3>`;
+    if (p.url && p.url !== "#") tile.href = safeUrl(p.url);
+    if (p.image) { const ph = tile.querySelector(".ph"); ph.style.background = `center/cover url("${encodeURI(p.image)}")`; ph.querySelector("span")?.remove(); }
+  }
+});
 }

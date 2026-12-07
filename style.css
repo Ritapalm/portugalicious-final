@@ -49,7 +49,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offse
 .mosaic a{position:relative;text-decoration:none;color:#fff;border-radius:var(--r);overflow:hidden}
 .mosaic .ph{position:absolute;inset:0;transition:transform .4s}.mosaic a:hover .ph{transform:scale(1.03)}
 .mosaic .ph::before{content:'';position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.6));z-index:1}
-.mosaic .ph .cam{display:none}.mosaic .cap{position:absolute;left:20px;right:20px;bottom:18px;z-index:2}.mosaic h3{font-size:28px;margin:0 0 4px}.mosaic p{margin:0;font-size:14.5px;opacity:.92}
+.mosaic .ph .cam{display:none}.mosaic .cap{position:absolute;left:20px;right:20px;bottom:18px;z-index:2}.mosaic h3{font-size:28px;margin:0 0 4px}.mosaic p{margin:0;font-size:14.5px;opacity:.92}.mosaic .kicker{display:block;font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.85;margin-bottom:6px}.mosaic h3.t{font-size:clamp(19px,1.7vw,24px);line-height:1.15}
 .m1{grid-column:span 2;grid-row:span 2}.m2{grid-column:span 2}
 @media(max-width:760px){.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:190px}.m1,.m2{grid-column:span 2}.m1{grid-row:span 1}}
 @media(max-width:480px){.mosaic{grid-template-columns:minmax(0,1fr);grid-auto-rows:170px}.mosaic a{grid-column:auto!important}}
