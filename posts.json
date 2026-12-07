@@ -1,10 +1,13 @@
 [
 {"cat": "food", "title": "7 recipes not to miss on a Portuguese Christmas table", "summary": "Bacalhau, rabanadas, sonhos, filhós, aletria, arroz doce and Bolo-Rei: the dishes that make it feel like Christmas.", "url": "story-7-christmas-recipes.html", "image": "images/christmas-table.jpg"},
+{"cat": "food", "title": "There are two kings at a Portuguese Christmas table", "summary": "Bacalhau and Bolo-Rei: the two kings of a Portuguese Christmas.", "image": "images/christmas-table.jpg", "url": "story-two-kings.html"},
 {"cat": "explore", "title": "Where Portugal does Christmas best: 5 markets worth the trip", "summary": "From the castle walls of Óbidos to Lisbon's festive lights, the Christmas markets locals love.", "url": "story-christmas-markets.html"},
-{"cat": "local", "title": "Why Portuguese trees stay up until the kings arrive", "summary": "In Portugal, Christmas lasts until 6 January, Dia de Reis, when the Three Kings arrive and the decorations finally come down.", "url": "#"},
+{"cat": "local", "title": "Why Portuguese trees stay up until the kings arrive", "summary": "In Portugal, Christmas lasts until 6 January, Dia de Reis, when the Three Kings arrive and the decorations finally come down.", "url": "story-christmas-tree-kings.html"},
 {"cat": "fun-facts", "title": "The 650-year-old friendship between Portugal and England", "summary": "How a treaty from 1373 is still in force today.", "url": "story-oldest-alliance.html"},
 {"cat": "food", "title": "Where the pastel de nata was born", "summary": "The monks of Belém and the recipe they kept secret.", "url": "story-pastel-de-nata.html"},
 {"cat": "explore", "title": "Sintra in one day", "summary": "Palaces, forests and the best travesseiro in town.", "url": "story-sintra-in-one-day.html"},
-{"cat": "local", "title": "How to order coffee like a local", "summary": "Bica, galão or meia de leite? Here's the code.", "url": "#"},
-{"cat": "fun-facts", "title": "Why half the world's cork is Portuguese", "summary": "A walk through the cork oak forests of the Alentejo.", "url": "story-cork-country.html"}
+{"cat": "local", "title": "How to order coffee like a local", "summary": "Bica, galão or meia de leite? Here's the code.", "url": "story-coffee-like-a-local.html"},
+{"cat": "fun-facts", "title": "Why almost half the world's cork is Portuguese", "summary": "A walk through the cork oak forests of the Alentejo.", "url": "story-cork-country.html"},
+{"cat": "fun-facts", "title": "Tempura's Portuguese secret", "summary": "How Portuguese sailors and missionaries gave Japan one of its most famous dishes.", "url": "story-tempura-secret.html"},
+{"cat": "fun-facts", "title": "Borders that stayed put", "summary": "Why Portugal has one of the oldest borders in Europe.", "url": "story-oldest-borders.html"}
 ]
