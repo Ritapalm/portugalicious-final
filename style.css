@@ -90,3 +90,4 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offse
 .back{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 h1 .sub{display:block;font-size:.34em;letter-spacing:-.01em;line-height:1.15;margin-top:.3em;color:var(--blue)}
 .head-in img.head-photo{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;padding:0}
+.mosaic .m4 .ph::before{background:linear-gradient(transparent 20%,rgba(10,25,60,.85))}
